@@ -1,0 +1,81 @@
+@media (max-width: 1199px)
+{
+    /*---------------
+        Main styles
+    ---------------*/
+    ._marg
+    {
+        margin-top: 120px;
+    }
+
+
+
+    /*---------------
+		Page head
+	---------------*/
+
+
+
+    /*----------------
+		Typography
+	----------------*/
+
+
+
+    /*------------
+		Header
+	------------*/
+    .header__menu-item + .header__menu-item
+    {
+        margin-left: 40px;
+    }
+
+
+    /*------------
+		Btns
+	------------*/
+
+
+
+    /*-----------------
+		Main section
+	-----------------*/
+    .about__item-img
+    {
+        width: 50%;
+    }
+
+    .about__item-text
+    {
+        width: calc(50% - 30px);
+    }
+
+
+    .payouts__head-coll
+    {
+        width: calc(50% - 30px);
+    }
+
+    .payouts__head-img
+    {
+        width: 50%;
+    }
+
+
+    .how-play__items
+    {
+        margin-left: -50px;
+    }
+
+    .how-play__item
+    {
+        width: calc(100%/3 - 50px);
+        margin-left: 50px;
+    }
+
+
+
+    /*------------
+		Footer
+	------------*/
+}

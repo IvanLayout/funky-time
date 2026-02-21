@@ -1,0 +1,504 @@
+@media (max-width: 1024px)
+{
+    /*---------------
+        Main styles
+    ---------------*/
+    body
+    {
+        font-size: 17px;
+        line-height: 2.06;
+    }
+
+    .menu-open
+    {
+        overflow: hidden;
+    }
+
+    ._marg
+    {
+        margin-top: 100px;
+    }
+
+    .main
+    {
+        padding-top: 90px;
+    }
+
+
+
+    /*---------------
+		Page head
+	---------------*/
+    .section-head
+    {
+        flex-wrap: wrap;
+    }
+
+    .section-head__main-title
+    {
+        width: 100%;
+    }
+
+    .section-head__desc
+    {
+        width: 100%;
+        max-width: none;
+        margin: 30px 0 0;
+    }
+
+    .main-title
+    {
+        font-size: 42px;
+    }
+
+    .main-title__global
+    {
+        left: -20px;
+
+        font-size: 140px;
+        line-height: 102px;
+
+        margin-left: 0;
+    }
+
+
+
+    /*----------------
+		Typography
+	----------------*/
+    .text-block h1,
+    .text-block .title
+    {
+        font-size: 42px;
+
+        margin-bottom: 40px;
+    }
+
+    .text-block h2
+    {
+        font-size: 42px;
+
+        margin-bottom: 40px;
+    }
+
+
+
+    /*------------
+		Header
+	------------*/
+    .header
+    {
+        padding: 20px 0;
+    }
+
+    .header__menu
+    {
+        position: fixed;
+        z-index: 99;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        visibility: hidden;
+        overflow: hidden;
+        overflow-y: auto;
+        flex-direction: column;
+
+        width: 100%;
+        height: 100%;
+        padding: 90px 20px;
+
+        pointer-events: none;
+
+        opacity: 0;
+        background: #020056;
+
+        transition: opacity .2s linear, visibility .2s linear;
+    }
+
+    .header__menu.show
+    {
+        visibility: visible;
+
+        pointer-events: auto;
+
+        opacity: 1;
+    }
+
+    .header__menu-flex
+    {
+        width: 100%;
+        margin: auto;
+    }
+
+    .header__menu-item
+    {
+        width: 100%;
+    }
+
+    .header__menu-item + .header__menu-item
+    {
+        margin: 24px 0 0;
+    }
+
+    .header__menu-link
+    {
+        font-size: 17px;
+        line-height: 20px;
+
+        width: 100%;
+    }
+
+    .header__logo
+    {
+        z-index: 100;
+    }
+
+    .mini-modal_lang
+    {
+        z-index: 100;
+
+        margin-left: auto;
+    }
+
+    .mob-menu-btn
+    {
+        z-index: 100;
+
+        display: flex;
+
+        margin-left: 30px;
+    }
+
+
+
+    /*------------
+		Btns
+	------------*/
+
+
+
+    /*-----------------
+		Main section
+	-----------------*/
+    .first-section__wrap
+    {
+        padding: 99px 0 225px;
+    }
+
+    .first-section__wrap::before
+    {
+        left: 50%;
+
+        transform: translateX(-50%);
+    }
+
+    .first-section__wrap::after
+    {
+        display: none;
+    }
+
+    .first-section__bg::before,
+    .first-section__bg::after
+    {
+        width: 147%;
+    }
+
+    .first-section__bg img
+    {
+        object-position: 89% 50%;
+    }
+
+    .first-section__box
+    {
+        max-width: 444px;
+    }
+
+    .first-section__title
+    {
+        font-size: 52px;
+    }
+
+    .first-section__desc
+    {
+        line-height: 1.88;
+
+        margin-top: 20px;
+    }
+
+    .first-section__wrap-btn::before
+    {
+        top: -15%;
+    }
+
+
+    .main-info
+    {
+        margin-top: -141px;
+    }
+
+    .main-info__bg
+    {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .main-info__title
+    {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .main-info__items
+    {
+        max-width: 590px;
+        margin-top: 32px;
+    }
+
+    .main-info__number
+    {
+        font-size: 64px;
+        line-height: 47px;
+    }
+
+
+    .article__flex
+    {
+        padding-top: 0;
+    }
+
+    .article__coll
+    {
+        width: 100%;
+    }
+
+    .article__colr
+    {
+        width: calc(100% - 20px);
+        max-width: 708px;
+        margin: 50px 0 0 auto;
+    }
+
+    .article__img::before
+    {
+        top: -20px;
+        right: 20px;
+        left: auto;
+
+        width: calc(100vw - 60px);
+    }
+
+    .article__img
+    {
+        padding-bottom: 57.2%;
+    }
+
+    .about__main-title
+    {
+        padding-top: 64px;
+    }
+
+    .about__items
+    {
+        margin-top: -20px;
+    }
+
+    .about__item
+    {
+        margin-top: 70px;
+    }
+
+    .about__item:nth-child(2n+1)
+    {
+        flex-direction: row;
+    }
+
+    .about__item-text
+    {
+        width: 100%;
+        max-width: none;
+    }
+
+    .about__item-img
+    {
+        order: 2;
+
+        width: calc(100% - 20px);
+        max-width: 614px;
+        margin: 30px 0 0 auto;
+        padding-top: 20px;
+    }
+
+    .about__item:nth-child(2n) .about__item-img
+    {
+        margin-left: 0;
+    }
+
+    .about__item-img::before
+    {
+        left: 20px;
+
+        width: calc(100vw - 60px);
+        height: calc(100% - 20px);
+    }
+
+    .about__item:nth-child(2n+1) .about__item-img::before
+    {
+        right: 20px;
+    }
+
+
+
+    .payouts__bg
+    {
+        padding: 50px 0;
+    }
+
+    .payouts__head-coll
+    {
+        width: 100%;
+        max-width: none;
+    }
+
+    .payouts__main-title
+    {
+        padding-top: 60px;
+    }
+
+    .payouts__main-title br
+    {
+        display: none;
+    }
+
+    .payouts__head-text
+    {
+        margin-top: 30px;
+    }
+
+    .payouts__head-img
+    {
+        order: 2;
+
+        width: calc(100% - 20px);
+        max-width: 614px;
+        margin: 30px 0 0 auto;
+        padding-top: 20px;
+    }
+
+    .payouts__head-img::before
+    {
+        right: 20px;
+        left: auto;
+
+        width: calc(100vw - 60px);
+        height: calc(100% - 20px);
+    }
+
+    .payouts__info-icon
+    {
+        margin-right: 20px;
+    }
+
+
+    .payouts__bg::after
+    {
+        display: none;
+    }
+
+    .payouts__bg::before
+    {
+        left: 50%;
+
+        transform: translateX(-50%);
+    }
+
+
+
+    .how-play__items
+    {
+        margin-left: -80px;
+    }
+
+    .how-play__item
+    {
+        width: calc(100%/3 - 80px);
+        margin-left: 80px;
+    }
+
+
+    .bonus-game__bg::after
+    {
+        display: none;
+    }
+
+    .bonus-game__bg::before
+    {
+        left: 50%;
+
+        transform: translateX(-50%);
+    }
+
+
+
+    .bonus-game__bg
+    {
+        padding: 50px 0;
+    }
+
+    .bonus-game .main-title
+    {
+        padding-top: 61px;
+    }
+
+    .bonus-game .main-title__global
+    {
+        top: 0;
+    }
+
+    .bonus-game__items
+    {
+        margin-top: 10px;
+    }
+
+    .bonus-game__item
+    {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .bonus-game__img
+    {
+        min-height: 200px;
+        padding-bottom: 43.605%;
+    }
+
+
+
+    .faq__main-title
+    {
+        padding-top: 63px;
+    }
+
+
+    .faq__items
+    {
+        margin: 10px 0 0;
+    }
+
+    .faq__item
+    {
+        width: 100%;
+        margin: 40px 0 0;
+    }
+
+
+
+    /*------------
+		Footer
+	------------*/
+    .footer
+    {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+}

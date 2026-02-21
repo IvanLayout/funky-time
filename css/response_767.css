@@ -1,0 +1,365 @@
+@media (max-width: 767px)
+{
+    /*---------------
+        Main styles
+    ---------------*/
+    ._marg
+    {
+        margin-top: 70px;
+    }
+
+    body
+    {
+        font-size: 15px;
+        line-height: 1.87;
+    }
+
+
+
+    /*---------------
+		Page head
+	---------------*/
+    .main-title
+    {
+        font-size: 30px;
+    }
+
+    .main-title__global
+    {
+        font-size: 80px;
+        line-height: 58px;
+    }
+
+    .small-title
+    {
+        font-size: 20px;
+
+        margin-top: 30px;
+    }
+
+
+
+    /*----------------
+		Typography
+	----------------*/
+    .text-block h1,
+    .text-block .title
+    {
+        font-size: 30px;
+
+        margin-bottom: 20px;
+    }
+
+    .text-block h2
+    {
+        font-size: 30px;
+
+        margin-bottom: 20px;
+    }
+
+    .text-block h3
+    {
+        font-size: 24px;
+        font-weight: 900;
+
+        margin-bottom: 10px;
+    }
+
+    .text-block h4
+    {
+        font-size: 20px;
+
+        margin-bottom: 10px;
+    }
+
+
+
+    /*------------
+		Header
+	------------*/
+    .header__logo img
+    {
+        width: 180px;
+    }
+
+
+
+    /*------------
+		Btns
+	------------*/
+    .main-btn
+    {
+        line-height: 50px;
+    }
+
+
+
+    /*-----------------
+		Main section
+	-----------------*/
+    .first-section__wrap
+    {
+        padding: 50px 0 140px;
+    }
+
+    .first-section__wrap::before
+    {
+        top: 0;
+
+        width: 100%;
+        height: 100%;
+    }
+
+    .first-section__box
+    {
+        max-width: 376px;
+    }
+
+    .first-section__title
+    {
+        font-size: 30px;
+    }
+
+    .first-section__wrap-btn::before
+    {
+        top: 8px;
+
+        width: 18px;
+        height: 62px;
+
+        background-image: url(../images/arrow2.svg);
+    }
+
+    .first-section__wrap-btn::before
+    {
+        left: calc(100% + 38px);
+
+        transform: matrix(-.66, .75, .75, .66, 0, 0);
+    }
+
+
+    .main-info
+    {
+        margin-top: -105px;
+    }
+
+    .main-info__bg
+    {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .main-info__title
+    {
+        font-size: 20px;
+    }
+
+    .main-info__title br
+    {
+        display: none;
+    }
+
+    .main-info__items
+    {
+        max-width: 440px;
+    }
+
+    .main-info__number
+    {
+        font-size: 50px;
+        line-height: 37px;
+    }
+
+    .main-info__name
+    {
+        font-size: 18px;
+        line-height: normal;
+
+        margin-top: 10px;
+    }
+
+
+
+    .about__main-title
+    {
+        padding-top: 31px;
+    }
+
+    .about__item
+    {
+        margin-top: 50px;
+    }
+
+
+
+    .payouts__bg::before
+    {
+        width: 100%;
+    }
+
+    .payouts__main-title
+    {
+        padding-top: 30px;
+    }
+
+    .payouts__head-text
+    {
+        margin-top: 20px;
+    }
+
+    .payouts__info
+    {
+        margin-top: 30px;
+    }
+
+    .payouts__info-icon
+    {
+        width: 60px;
+        height: 60px;
+    }
+
+
+
+    .how-play__items
+    {
+        margin-left: 0;
+    }
+
+    .how-play__items::before
+    {
+        display: none;
+    }
+
+    .how-play__item
+    {
+        width: 100%;
+        margin: 30px 0 0 0;
+    }
+
+    .how-play__item::before
+    {
+        top: 56px;
+
+        transform: rotate(90deg);
+    }
+
+    .how-play__item::after
+    {
+        content: "";
+
+        position: absolute;
+        z-index: -1;
+        top: 61px;
+        left: -20px;
+
+        width: calc(100% + 40px);
+        height: 2px;
+
+        opacity: .24;
+        background: #ADADEE;
+    }
+
+    .how-play__number
+    {
+        font-size: 50px;
+        line-height: 36px;
+
+        padding-left: 17px;
+    }
+
+    .how-play__text
+    {
+        font-size: 18px;
+        line-height: 1.56;
+
+        margin-top: 40px;
+    }
+
+
+
+    .bonus-game__bg::before
+    {
+        width: 100%;
+    }
+
+    .bonus-game .main-title
+    {
+        padding-top: 31px;
+    }
+
+    .bonus-game__name
+    {
+        font-size: 24px;
+
+        margin-top: 20px;
+    }
+
+
+    .bonus-game__info
+    {
+        margin-top: 30px;
+    }
+
+
+    .banner
+    {
+        margin-top: 30px;
+        padding: 0;
+    }
+
+    .banner__img img
+    {
+        border-radius: 0;
+    }
+
+
+
+    .faq__main-title
+    {
+        padding-top: 31px;
+    }
+
+
+    .faq__items
+    {
+        margin-top: 0;
+    }
+
+    .faq__item
+    {
+        margin-top: 30px;
+    }
+
+    .faq__question
+    {
+        font-size: 24px;
+    }
+
+    .faq__text
+    {
+        margin-top: 10px;
+    }
+
+
+
+    /*------------
+		Footer
+	------------*/
+    .footer
+    {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .footer__copy
+    {
+        line-height: normal;
+
+        opacity: .4;
+    }
+
+    .footer__policy
+    {
+        line-height: normal;
+    }
+}
